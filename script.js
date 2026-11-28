@@ -1,16 +1,21 @@
+
 // Personnalise ce fichier avant de publier le site.
 const CONFIG = {
-  // Date locale française : 6 décembre 2026 à 22 h 22.
-  targetDate: "2026-11-06T22:22:00+01:00",
-  // Remplace ce texte par ta lettre personnelle.
-  letter: `Coucou toi,
+  // Date : 6 décembre 2026 à 22 h 22.
+  targetDate: "2026-12-06T22:22:00+01:00",
 
-Écris ici ton message. Tu peux raconter votre rencontre, ce que tu aimes chez elle, vos souvenirs préférés et ce que ces six mois représentent pour toi.
+  // Ta lettre personnelle.
+  letter: `Coucou mon pingouin,
 
-Je suis tellement heureux de partager cette histoire avec toi. Et j'ai hâte de vivre tous les prochains chapitres à tes côtés.
+On fête déjà nos 6 mois !
 
-Je t'aime. ❤️`,
-  // Ajoute les photos dans assets/photos, puis indique leurs noms et légendes ici.
+Et ce sont les 6 mois que j'ai préférés de toute ma vie. J'adore chaque moment avec toi. Tu es ma personne préférée, la personne à qui je pense tout le temps, genre vraiment tout le temps... et ça ne me dérange absolument pas.
+
+Je te remercie énormément d'être ma copine, de m'accepter comme je suis et de m'aimer avec mes qualités comme mes défauts. Moi, j'adore être ton copain et j'espère pouvoir le rester encore très, très longtemps. Enfin, façon, je ne te laisse pas le choix mdrrr.
+
+Je t'aime énormément, mon pingouin. Tu es merveilleuse, et je te trouve parfaite ❤️`,
+
+  // Photos dans assets/photos.
   photos: [
     { file: "photo-01.jpeg", caption: "" },
     { file: "photo-02.jpeg", caption: "" },
@@ -28,6 +33,7 @@ Je t'aime. ❤️`,
     { file: "photo-14.jpeg", caption: "" },
   ]
 };
+
 
 const $ = (id) => document.getElementById(id);
 const target = new Date(CONFIG.targetDate);
