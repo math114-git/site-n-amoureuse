@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Pour ma n'amoureuse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Accueil">M <span>♥</span> R</a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Activer la musique</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow"></p>
+      <h1>Joyeux 6 mois<br><em>mon pingouin</em></h1>
+      <p class="intro">ça fait déjà 6 mois !</p>
+
+      <div class="countdown-card">
+        <p class="countdown-caption" id="countdownCaption">Encore un peu de patience...</p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><strong id="days">--</strong><span>jours</span></div>
+          <div><strong id="hours">--</strong><span>heures</span></div>
+          <div><strong id="minutes">--</strong><span>minutes</span></div>
+          <div><strong id="seconds">--</strong><span>secondes</span></div>
+        </div>
+        <p class="target-date">6 décembre · 22 h 22</p>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="scroll-hint">Fais défiler<span>↓</span></div>
+    </section>
+
+    <section class="surprises" id="surprises">
+      <p class="eyebrow">Pour toi, avec tout mon cœur</p>
+      <h2>J'ai gardé deux petites surprises.</h2>
+      <p class="section-intro">Elles s'ouvriront le 6 décembre à 22 h 22. En attendant, elles gardent leur secret…</p>
+
+      <div class="surprise-grid">
+        <article class="surprise-card locked" id="letterCard">
+          <div class="card-icon">✉</div>
+          <p class="card-kicker">Quelques mots rien que pour toi</p>
+          <h3>Une lettre pour toi</h3>
+          <p></p>
+          <button class="open-button" data-locked="true" type="button">Encore un peu de patience <span>♡</span></button>
+        </article>
+        <article class="surprise-card locked" id="albumCard">
+          <div class="card-icon">♡</div>
+          <p class="card-kicker">Nos instants préférés</p>
+          <h3>Notre album</h3>
+          <p></p>
+          <button class="open-button" data-locked="true" type="button">Encore un peu de patience <span>♡</span></button>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-heart">♥</div>
+      <p>À nos six premiers mois… et à tous ceux qui suivront.</p>
+      <small>Fait avec amour, par Mathias.</small>
+    </footer>
+  </main>
+
+  <div class="modal" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <div class="modal-panel letter-panel">
+      <button class="close-modal" type="button" aria-label="Fermer">×</button>
+      <div class="modal-symbol">💌</div>
+      <p class="eyebrow"></p>
+      <h2 id="letterTitle">Ma lettre pour toi</h2>
+      <div class="letter-content" id="letterContent"></div>
+      <p class="signature">Avec tout mon amour, <span>Mathias</span> ♥</p>
+    </div>
+  </div>
+
+  <div class="modal" id="albumModal" role="dialog" aria-modal="true" aria-labelledby="albumTitle">
+    <div class="modal-panel album-panel">
+      <button class="close-modal" type="button" aria-label="Fermer">×</button>
+      <div class="modal-symbol">📷</div>
+      <p class="eyebrow"></p>
+      <h2 id="albumTitle">Notre album de souvenirs</h2>
+      <p class="album-note"></p>
+      <div class="photo-grid" id="photoGrid"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-label="Photo agrandie">
+    <button class="close-lightbox" type="button" aria-label="Fermer">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <audio id="backgroundMusic" src="assets/musique.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
